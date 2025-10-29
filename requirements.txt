@@ -1,0 +1,10 @@
+# Core
+pandas>=2.1
+numpy>=1.26
+duckdb>=1.0
+requests>=2.31
+urllib3>=2.0
+streamlit>=1.37
+
+# Nice to have (safe to keep)
+python-dotenv>=1.0
